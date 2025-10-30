@@ -1,0 +1,12 @@
+ccxt
+pandas>=1.5
+numpy
+matplotlib
+plotly
+jupyterlab
+tqdm
+scipy
+ta
+requests
+python-dateutil
+pyarrow

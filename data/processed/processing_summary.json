@@ -1,0 +1,54 @@
+{
+  "processing_timestamp": "2025-10-29T15:21:44.205387",
+  "config_parameters": {
+    "lookback_hours": 336,
+    "z_entry": 2.0,
+    "z_exit": 0.5,
+    "z_stop": 4.0,
+    "max_hold_hours": 336,
+    "notional_fraction": 0.5,
+    "perp_leverage": 3
+  },
+  "assets_processed": [
+    "BTC/USDT",
+    "ETH/USDT"
+  ],
+  "total_records": 17280,
+  "validation_status": "pass",
+  "asset_statistics": {
+    "BTC/USDT": {
+      "record_count": 8640,
+      "valid_z_scores": 8541,
+      "date_range": [
+        "2025-05-02T12:00:00",
+        "2025-10-29T11:00:00"
+      ],
+      "z_score_mean": 0.024760434319704837,
+      "z_score_std": 1.102540971965031,
+      "z_score_min": -10.339928449500379,
+      "z_score_max": 12.688873938590302,
+      "extreme_z_count": 533,
+      "basis_spread_mean": -43.18438657407417,
+      "basis_spread_std": 19.02525376780481,
+      "basis_spread_min": -198.25999999999476,
+      "basis_spread_max": 219.89999999999418
+    },
+    "ETH/USDT": {
+      "record_count": 8640,
+      "valid_z_scores": 8541,
+      "date_range": [
+        "2025-05-02T12:00:00",
+        "2025-10-29T11:00:00"
+      ],
+      "z_score_mean": -0.0033215328780761017,
+      "z_score_std": 1.0942534206510763,
+      "z_score_min": -13.290502413746207,
+      "z_score_max": 7.158784239183742,
+      "extreme_z_count": 514,
+      "basis_spread_mean": -1.3904050925925895,
+      "basis_spread_std": 0.7178995017834653,
+      "basis_spread_min": -11.449999999999818,
+      "basis_spread_max": 3.0
+    }
+  }
+}

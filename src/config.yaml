@@ -1,0 +1,29 @@
+general:
+  assets: ["BTC/USDT", "ETH/USDT"]
+  exchanges: ["binance", "bybit"]
+  timeframe: "1h"
+  history_days: 180
+  start_date: null
+  end_date: null
+
+strategy:
+  lookback_hours: 336
+  z_entry: 2.0
+  z_exit: 0.5
+  z_stop: 4.0
+  max_hold_hours: 336
+  notional_fraction: 0.5
+  perp_leverage: 3
+
+fees:
+  maker: 0.0002
+  taker: 0.0005
+  slippage_pct: 0.0005
+
+execution:
+  enter_at: "next_open"
+  exit_at: "next_open"
+
+backtest:
+  initial_capital: 100000
+  funding_interval_hours: 8

@@ -1,0 +1,122 @@
+COMPLETE DATA FOR LATEX PLACEHOLDERS
+=====================================
+
+Copy this entire file and give it to ChatGPT along with your LaTeX file.
+
+METADATA:
+---------
+[START_DATE] = 2025-05-03 08:00:00
+[END_DATE] = 2025-10-30 07:00:00
+[ASSETS] = BTC/USDT, ETH/USDT
+[TOTAL_SIGNALS] = 2070
+[TOTAL_TRADES] = 4140
+[TOTAL_POSITIONS] = 1035
+
+PERFORMANCE:
+------------
+[TOTAL_RETURN] = 0.00
+[ANNUALIZED_RETURN] = 0.00
+[SHARPE_RATIO] = -0.000
+[SORTINO_RATIO] = 0.000
+[CALMAR_RATIO] = 0.000
+[OMEGA_RATIO] = 1.000
+[MAX_DRAWDOWN] = 97.00
+[WIN_RATE] = 0.00
+[PROFIT_FACTOR] = 0.00
+[EXCESS_RETURN] = 0.00
+[BEST_MONTH] = 0.00
+[WORST_MONTH] = 0.00
+[MONTHLY_WIN_RATE] = 0.00
+
+RISK:
+-----
+[VOLATILITY] = 34.24
+[DOWNSIDE_VOLATILITY] = 2.05
+[MAX_DD_DURATION] = 4267
+[VAR_95] = -5.11
+[CVAR_95] = -5.70
+
+TRADING:
+--------
+[AVG_WIN] = 0.00
+[AVG_LOSS] = 0.00
+[AVG_DURATION] = 0.0
+
+COSTS:
+------
+[TOTAL_FEES] = 50168.82
+[TOTAL_SLIPPAGE] = 8135.48
+[TOTAL_FUNDING] = 0.00
+[COST_RATIO] = 58.30
+
+STRATEGY CONFIG:
+----------------
+[Z_ENTRY] = 2.0
+[Z_EXIT] = 0.5
+[Z_STOP] = 4.0
+[LOOKBACK_HOURS] = 336
+[MAX_HOLD_HOURS] = 336
+[POSITION_SIZE] = 50
+[PERP_LEVERAGE] = 3
+[INITIAL_CAPITAL] = 100000
+[RISK_FREE_RATE] = 2.0
+[MAKER_FEE] = 0.02
+[TAKER_FEE] = 0.05
+[SLIPPAGE] = 0.01
+[NOTIONAL_FRACTION] = 0.50
+
+DATA SUMMARY:
+-------------
+[EQUITY_POINTS] = 4321
+[FUNDING_PAYMENTS] = 0
+[SIGNALS_GENERATED] = 2070
+
+ASSESSMENTS:
+------------
+[PERFORMANCE_ASSESSMENT] = weak
+[RISK_CONTROL_ASSESSMENT] = poor
+[WIN_RATE_ASSESSMENT] = challenging
+[PROFIT_FACTOR_ASSESSMENT] = poor
+[VOLATILITY_ASSESSMENT] = high
+[DRAWDOWN_ASSESSMENT] = poor
+[DISTRIBUTION_ASSESSMENT] = asymmetric
+
+ASSET BREAKDOWN:
+----------------
+[ASSET_1] = BTC/USDT
+[TRADES_1] = 2070
+[WIN_RATE_1] = 0.00
+[PNL_1] = 0.00
+
+[ASSET_2] = ETH/USDT
+[TRADES_2] = 2070
+[WIN_RATE_2] = 0.00
+[PNL_2] = 0.00
+
+=====================================
+END OF DATA
+=====================================
+
+IMAGES:
+-------
+ONLY ONE IMAGE IS AVAILABLE: figs/basis_evolution.png
+
+For image includes in the LaTeX file:
+- KEEP: \includegraphics{figs/basis_evolution.png}
+- REMOVE OR COMMENT OUT: equity_curve.png (not generated)
+- REMOVE OR COMMENT OUT: performance_dashboard.png (not generated)  
+- REMOVE OR COMMENT OUT: drawdown_analysis.png (not generated)
+
+=====================================
+
+CHATGPT PROMPT:
+---------------
+"Please replace all placeholders in my LaTeX file with the values above. 
+The placeholders are in the format [PLACEHOLDER_NAME]. Replace each one 
+with its corresponding value from this list. 
+
+ALSO: Comment out or remove any \includegraphics lines for images that 
+don't exist (equity_curve.png, performance_dashboard.png, drawdown_analysis.png).
+Only keep the basis_evolution.png image include.
+
+Keep all LaTeX formatting intact."
